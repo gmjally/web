@@ -696,6 +696,7 @@
       <li><a href="#grants">Grants</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#talks">Talks &amp; Workshops</a></li>
       <li><a href="#research-team">Research Team</a></li>
       <li><a href="#students">Students</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -770,6 +771,18 @@
     <div id="teaching-container">
       <div style="color:var(--text-muted);font-size:0.85rem">Loading…</div>
     </div>
+  </section>
+
+  <!-- TALKS -->
+  <section class="section" id="talks">
+    <h2 class="section-title">Talks, Workshops &amp; Organisation</h2>
+    <div id="featured-talks-container">
+      <div style="color:var(--text-muted);font-size:0.85rem">Loading…</div>
+    </div>
+    <a href="talks.html" class="full-list-link" style="margin-top:1.75rem">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4l4 4-4 4"/></svg>
+      View complete talks &amp; workshops list
+    </a>
   </section>
 
   <!-- RESEARCH TEAM -->
@@ -892,6 +905,29 @@
           items.forEach(p => { pubHtml += `<div class="pub-item">${gmName(typeof p==='object'?p.text:p)}</div>`; });
         });
         pfc.innerHTML = pubHtml || '<p style="color:var(--text-muted);font-size:0.83rem;padding:0.5rem 0">No featured publications yet — tick ⭐ in the admin panel.</p>';
+      }
+
+      // ── Talks (featured) ─────────────────────────────────────────────────
+      const tfc = document.getElementById('featured-talks-container');
+      if (tfc) {
+        const talks = data.talks || {};
+        const cats = [
+          {key:'invitedTalks', label:'Invited Talks'},
+          {key:'organisation', label:'Organisation'},
+          {key:'attended',     label:'Attended'}
+        ];
+        let talksHtml = '';
+        cats.forEach(({key, label}) => {
+          const items = (talks[key]||[]).filter(t => typeof t === 'object' ? t.featured : false);
+          if (!items.length) return;
+          talksHtml += `<div class="pub-category">${label}</div>`;
+          items.forEach(t => {
+            const text = typeof t === 'object' ? t.text : t;
+            talksHtml += `<div class="pub-item">${text}</div>`;
+          });
+        });
+        tfc.innerHTML = talksHtml ||
+          '<p style="color:var(--text-muted);font-size:0.83rem;padding:0.5rem 0">No featured talks yet — tick ⭐ in the admin panel.</p>';
       }
 
       // ── Teaching ─────────────────────────────────────────────────────────

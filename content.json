@@ -113,14 +113,16 @@
         "authors": "R. Das, S. Roy, [GM], T. Reed, M. Loyola",
         "funder": "Volunteer Centre of Western Australia INC",
         "amount": "AUD $20,000",
-        "years": "2025–2026"
+        "years": "2025–2026",
+        "featured": false
       },
       {
         "title": "\"Investigation of Integrating Generative AI into Engineering across Australasian Universities\"",
         "authors": "Peter Neal, Marina Belkina, Sarah Grundy, [GM], Rezwanul Haque, Scott Daniel, Sasha Nikolic, Sarah Lyden",
         "funder": "Australasian Association for Engineering Education",
         "amount": "AUD $20,000",
-        "years": "2024"
+        "years": "2024",
+        "featured": false
       },
       {
         "title": "\"Conversion between Brain Cancer Imaging Modalities using Generative AI\"",
@@ -135,91 +137,104 @@
         "authors": "Jake Kendrick and [GM]",
         "funder": "UWA Data Institute Summer Research Project Grant",
         "amount": "AUD $8,000",
-        "years": "2023–2024"
+        "years": "2023–2024",
+        "featured": false
       },
       {
         "title": "Workshop AAEE2023 \"ChatGPT vs Engineering Education: A pathway to becoming an everyday tool\"",
         "authors": "[GM]",
         "funder": "UWA Data Institute Travel Grant",
         "amount": "AUD $2,927",
-        "years": "2023"
+        "years": "2023",
+        "featured": false
       },
       {
         "title": "\"Smart Roadside Barriers with Enhanced Sustainability and Impact Resistance\"",
         "authors": "Mohamed Elchalakani, [GM], Adam Wittak and Thomas Braunl",
         "funder": "Road Safety Innovation Funds, Department of Infrastructure",
         "amount": "AUD $300,500",
-        "years": "2021–2023"
+        "years": "2021–2023",
+        "featured": false
       },
       {
         "title": "\"Digitization of Centrifugal Slurry Pumps\"",
         "authors": "Ali Karrech, [GM] and Mohamed Elchalakani",
         "funder": "Metso Sweden",
         "amount": "AUD $66,500",
-        "years": "2021–2024"
+        "years": "2021–2024",
+        "featured": false
       },
       {
         "title": "\"Drone Video Analytics for Short-Term Traffic Prediction\"",
         "authors": "Chao Sun, Mark Reynolds, Du Huynh, [GM] and Sharron Biermann",
         "funder": "WA Main Roads",
         "amount": "AUD $124,500",
-        "years": "2019–2020"
+        "years": "2019–2020",
+        "featured": false
       },
       {
         "title": "\"More Accurate Neurosurgical Navigation Through Computation of Brain Deformation\"",
         "authors": "Adam Wittek, [GM], Elena Pasternak, Arcady Dyskin, Karol Miller and Simon Warfield",
         "funder": "UWA Research Income Growth Grant",
         "amount": "AUD $20,000",
-        "years": "2018–2019"
+        "years": "2018–2019",
+        "featured": false
       },
       {
         "title": "\"Smart Material, Smart Construction, Smart Structures\"",
         "authors": "Arcady Dyskin, Elena Pasternak, Yuxia Hu and [GM]",
         "funder": "UWA Research Income Growth Grant",
         "amount": "AUD $10,000",
-        "years": "2018–2019"
+        "years": "2018–2019",
+        "featured": false
       },
       {
         "title": "\"Developing Technological Leaders\"",
         "authors": "Sally Male, Santiago Perez, [GM], et al.",
         "funder": "UWA Community of Practice Initiative",
         "amount": "AUD $20,000",
-        "years": "2018–2019"
+        "years": "2018–2019",
+        "featured": false
       },
       {
         "title": "\"VR Safety in Design\"",
         "authors": "Sally Male, Andrew Guzzomi and [GM]",
         "funder": "UWA Education Futures",
         "amount": "AUD $10,000",
-        "years": "2017–2018"
+        "years": "2017–2018",
+        "featured": false
       },
       {
         "title": "\"Ezone 4D Environment\"",
         "authors": "Sally Male, Andrew Guzzomi and [GM]",
         "funder": "UWA Education Futures",
         "amount": "AUD $10,000",
-        "years": "2017–2018"
+        "years": "2017–2018",
+        "featured": false
       },
       {
         "title": "\"UWA Summer School\"",
         "authors": "[GM]",
         "funder": "UWA Education Futures",
         "amount": "AUD $10,000",
-        "years": "2017–2018"
+        "years": "2017–2018",
+        "featured": false
       },
       {
         "title": "\"Photogrammetric Method of Distant Reconstruction of Displacement Fields\"",
         "authors": "[GM]",
         "funder": "International Mining for Developing Countries — IM4DC",
         "amount": "AUD $10,000",
-        "years": "2014–2015"
+        "years": "2014–2015",
+        "featured": false
       },
       {
         "title": "\"UWA Postgraduate Travel\"",
         "authors": "[GM]",
         "funder": "UWA Graduate Research School",
         "amount": "AUD $1,850",
-        "years": "2015–2016"
+        "years": "2015–2016",
+        "featured": false
       }
     ]
   },
@@ -1104,6 +1119,170 @@
       {
         "name": "Dr. Lucie Ketelsen",
         "thesis": "The impossible image: Bacterial iridescence and the view from anywhere"
+      }
+    ]
+  },
+  "talks": {
+    "invitedTalks": [
+      {
+        "text": "Lecture \"From pixels to patients – The Future of AI-Driven Neurosurgery\" in UWA Data Institute Research Bytes 2025 at The University of Western Australia, Australia, 30 April 2025",
+        "featured": false
+      },
+      {
+        "text": "Lecture \"From pixels to patients – The Future of AI-Driven Neurosurgery\" at The University of Western Australia, Australia, 27 March 2025",
+        "featured": false
+      },
+      {
+        "text": "Lecture \"ChatGPT and Assessments Integrity in Engineering Education\" in Blended Learning Community event Using AI in Learning and Teaching: Opportunities and Challenges, Edith Cowen University, Australia, 12 Dec 2023",
+        "featured": false
+      },
+      {
+        "text": "Seminar Panellist \"AIIA and KPMG Navigating AI report\" in KPMG Perth Australia, 28 Sep 2023",
+        "featured": false
+      },
+      {
+        "text": "Seminar \"Artificial Intelligence and its Future\" presented in Cisco Academy, University of Engineering and Technology Peshawar Pakistan, 17 Jan 2023",
+        "featured": false
+      },
+      {
+        "text": "Lecture \"Deformation measurement in the presence of discontinuities using intelligent algorithms\" presented in 12th International Conference on Electronics, Communications and Networks (CECNet), China, 4-7 Nov 2022",
+        "featured": false
+      },
+      {
+        "text": "Seminar \"Deformation measurement in the presence of discontinuities using intelligent algorithms\" presented in Department of Informatics, Institut Teknologi Sepuluh Nopember Indonesia, 4 Nov 2022",
+        "featured": false
+      },
+      {
+        "text": "Lecture \"Deformation measurement in the presence of discontinuities using intelligent algorithms\" presented in Conference on Smart Construction 2019, Perth Australia, 27-28 Nov 2019",
+        "featured": false
+      },
+      {
+        "text": "Keynote lecture \"Mobile Services\" presented in 1st National Conference on Security, Computing & Communication, Pakistan, 23-25 May 2008",
+        "featured": false
+      },
+      {
+        "text": "Lecture \"Mobile Commerce\" presented in workshop \"E-Commerce\" arranged by Higher Education Commission of Pakistan, 14 Dec 2006",
+        "featured": false
+      }
+    ],
+    "organisation": [
+      {
+        "text": "Organized and facilitated the workshop \"Seeing the forest and the trees: Developing resilience, assurance and educator capabilities for assessment design amid generative AI\" with P. Neal, S. Grundy, M. Belkina, S. Nikolic, S. Daniel, R. Haque, and S. Lyden in 36th Australasian Association for Engineering Education Conference (AAEE2025), Australia, 9 Dec 2025",
+        "featured": false
+      },
+      {
+        "text": "Awards Chair in Australasian Conference on Robotics and Automation (ACRA 2025), Perth Australia, 1-3 Dec 2025",
+        "featured": false
+      },
+      {
+        "text": "Awards Chair in Digital Image Computing: Techniques and Applications (DICTA2019), Perth Australia, 27-29 Dec 2024",
+        "featured": false
+      },
+      {
+        "text": "Organized and facilitated the workshop \"Evaluating and Transforming You and Your Colleagues' Assessments in an Age of Generative AI\" with P. Neal, S. Daniel, S. Grundy, R. Haque, S. Nikolic, M. Belkina, S. Lyden and C. Sandison in 52nd Annual Conference of the European Society for Engineering Education (SEFI), Switzerland, 2-5 Sep 2024",
+        "featured": false
+      },
+      {
+        "text": "Organized and facilitated the workshop \"ChatGPT vs Engineering Education: A Pathway to Becoming an Everyday Tool\" with S. Nikolic, S. Grundy, S. Daniel and R. Haque in 34th Australasian Association for Engineering Education Conference (AAEE2023), Australia, 5 Dec 2023",
+        "featured": false
+      },
+      {
+        "text": "Publicity Chair in Australasian Joint Conference on Artificial Intelligence (AJCAI2022), Perth Australia, 5-8 Dec 2022",
+        "featured": false
+      },
+      {
+        "text": "Organizing Committee member for Research in Engineering Education Symposium & Australasian Association of Engineering Education Conference (REES-AAEE-2021), Perth Australia, 5-8 Dec 2021",
+        "featured": false
+      },
+      {
+        "text": "Proceedings Chair in Digital Image Computing: Techniques and Applications (DICTA2019), Perth Australia, 2-4 Dec 2019",
+        "featured": false
+      },
+      {
+        "text": "Organizer, co-chair and editor of Smart materials, smart construction, smart structures workshop (Smart Construction 2019), Perth Australia, 27-28 Nov 2019",
+        "featured": false
+      },
+      {
+        "text": "Facilitated the workshop \"Developing and implementing non-placement work integrated learning into curricula\" with S. Male, A. Valentine and A. Guzzomi in 30th Australasian Association for Engineering Education Conference (AAEE2019), Australia, 9 Dec 2019",
+        "featured": false
+      },
+      {
+        "text": "Facilitated the workshop \"Implementing virtual work integrated learning\" with S. Male and A. Guzzomi in 29th Australasian Association for Engineering Education Conference (AAEE2018), New Zealand, 10 Dec 2018",
+        "featured": false
+      }
+    ],
+    "attended": [
+      {
+        "text": "5 hours workshop on Standard Mental Health First Aid Refresher, March 2022",
+        "featured": false
+      },
+      {
+        "text": "Completed UWA Health and Safety, and Cyber Security Essentials training 2022",
+        "featured": false
+      },
+      {
+        "text": "Completed Core Inclusion Training, University of Western Australia, 1 Dec 2021",
+        "featured": false
+      },
+      {
+        "text": "4 hours workshop on Developing Industry Linkages facilitated by EMS Research Office, University of Western Australia, Australia, 20 Nov 2020",
+        "featured": false
+      },
+      {
+        "text": "12 hours course on Standard Mental Health First Aid, Australia, 13 Nov 2019",
+        "featured": false
+      },
+      {
+        "text": "Half day workshop on Research Students and Mental Health facilitated by Graduate Research Office, University of Western Australia, Australia, Nov 2019",
+        "featured": false
+      },
+      {
+        "text": "1-day Carpe Diem Workshop by The University of Western Australia, Australia, 12 September 2017",
+        "featured": false
+      },
+      {
+        "text": "8 hours for Start Something 2015 facilitated by University of Western Australia, Australia, August 2015",
+        "featured": false
+      },
+      {
+        "text": "14 hours development program for postgraduate student on Introduction to University Teaching 2013 facilitated by Center of Advancement of Teaching & Learning, University of Western Australia, Australia, Feb-June 2013",
+        "featured": false
+      },
+      {
+        "text": "5-days Training Workshop with follow up sessions on UWA International Postgraduate Teachers Program 2012 by Dr. Lee Partridge at University of Western Australia, WA Australia, August – December 2012",
+        "featured": false
+      },
+      {
+        "text": "5-days Training Workshop on Embedded Systems Methodologies & Real Time Operating Systems by Engr. Zeeshan Khan at NWFP University of Engineering & Technology, Peshawar, Pakistan, May 4-8, 2010",
+        "featured": false
+      },
+      {
+        "text": "Seminar on Computing Technologies arranged by Department of Computer Systems Engineering, UET Peshawar, Pakistan, July 16, 2009",
+        "featured": false
+      },
+      {
+        "text": "International Symposium on Renewable Energy arranged by U.E.T Peshawar & DoST, Pakistan, June 3, 2008",
+        "featured": false
+      },
+      {
+        "text": "5-day Workshop on Probability Theory & Stochastic Processes by Dr. Tariq M Jadoon at University of Engineering & Technology, Peshawar, Pakistan, July 2007",
+        "featured": false
+      },
+      {
+        "text": "Training Workshop on Adobe FLEX by Engr. Khurram Haroon at NWFP University of Engineering & Technology, Peshawar, Pakistan, April 21, 2007",
+        "featured": false
+      },
+      {
+        "text": "Training Workshop on WCDMA Engineering Basics by Dr. Ismail Shah at NWFP University of Engineering & Technology, Peshawar, Pakistan, March 03, 2007",
+        "featured": false
+      },
+      {
+        "text": "Training Workshop on Distance Learning Education Program by Dr. Martin O'Reilly at NWFP University of Engineering & Technology, Peshawar, Pakistan, February 21, 2007",
+        "featured": false
+      },
+      {
+        "text": "International Symposium on Nanotechnology arranged by Department of Electrical Engineering, UET Peshawar, Nov 15, 2006",
+        "featured": false
       }
     ]
   }
