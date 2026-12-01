@@ -91,7 +91,10 @@ function renderSection(id, title, items) {
   return `
     <div class="talk-section" id="${id}">
       <h2 class="talk-section-title">${title} <span class="talk-count">(${items.length})</span></h2>
-      ${items.map(item => `<div class="talk-item">${item}</div>`).join('')}
+      ${items.map(item => {
+        const text = typeof item === 'object' ? item.text : item;
+        return `<div class="talk-item">${text}</div>`;
+      }).join('')}
     </div>`;
 }
 
